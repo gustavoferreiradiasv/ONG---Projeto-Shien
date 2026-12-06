@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Institucional - Meu Amigo de Pata</title>
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: white;
+    color: black;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 5%;
+    background: white;
+    border-bottom: 3px solid #f26522;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .08);
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #f26522;
+}
+
+nav {
+    display: flex;
+    gap: 1.8rem;
+}
+
+nav a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #f26522;
+}
+
+.botoes-header {
+    display: flex;
+    gap: .8rem;
+}
+
+.botao-header {
+    padding: .7rem 1.2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.quero-adotar {
+    background: #f26522;
+    color: white;
+    border: 2px solid #f26522;
+}
+
+.seja-parceiro {
+    border: 2px solid #f26522;
+    color: #f26522;
+    background: white;
+}
+
+
+/* =========================
+   BANNER
+========================= */
+
+.banner {
+    background: white;
+    border: 2px solid #f26522;
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.banner-conteudo {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.banner h1 {
+    margin: 0 0 1rem;
+    font-size: 2.5rem;
+    color: #333;
+}
+
+.banner h1 span {
+    color: #f26522;
+}
+
+.banner p {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.7;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+
+/* =========================
+   CONTEÚDO
+========================= */
+
+.conteudo {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+/* Caixa que envolve cada bloco de texto */
+.secao {
+    margin-bottom: 2.5rem;
+    padding: 2rem;
+    background: white;
+    border: 2px solid #f26522;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(242, 101, 34, .18);
+}
+
+.secao h2 {
+    margin: 0 0 1.2rem;
+    font-size: 1.8rem;
+    color: #333;
+}
+
+.secao h2 span {
+    color: #f26522;
+}
+
+.secao p {
+    line-height: 1.7;
+    color: #444;
+    margin: 0 0 1rem;
+}
+
+.secao p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.card {
+    background: white;
+    padding: 1.8rem;
+    border: 1px solid #f3d3c0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(242, 101, 34, .12);
+    text-align: center;
+}
+
+/* Tamanho dos emojis */
+.icone {
+    font-size: 4rem;
+    line-height: 1;
+    margin-bottom: 1rem;
+}
+
+.card h3 {
+    margin: 0 0 .7rem;
+}
+
+.card p {
+    margin: 0;
+}
+
+
+/* =========================
+   ETAPAS
+========================= */
+
+.etapas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.etapa {
+    background: white;
+    padding: 1.5rem;
+    border: 1px solid #f3d3c0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(242, 101, 34, .12);
+}
+
+.numero {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #f26522;
+    color: #fff;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.etapa h3 {
+    margin: 0 0 .6rem;
+}
+
+.etapa p {
+    margin: 0;
+}
+
+
+/* =========================
+   LINK
+========================= */
+
+.link-adocao {
+    color: #f26522;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.link-adocao:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   PROPÓSITO
+========================= */
+
+.secao.proposito {
+    background: white;
+    border-color: #f26522;
+}
+
+.proposito h2 {
+    color: #f26522;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #f26522;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Tamanho do emoji do rodapé */
+footer .emoji {
+    font-size: 1.4rem;
+    vertical-align: middle;
+}
+
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .etapas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .banner h1 {
+        font-size: 2rem;
+    }
+
+    .secao {
+        padding: 1.4rem;
+    }
+
+    .etapas {
+        grid-template-columns: 1fr;
+    }
+
+    .botoes-header {
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+
+}
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         HEADER
+    ========================= -->
+
+    <header>
+
+        <div class="logo">
+            Meu amigo de Patas
+        </div>
+
+
+        <nav>
+
+            <a href="index.html">
+                Início
+            </a>
+
+            <a href="Pagamento.html">
+                Doação
+            </a>
+
+              <a href="adote.html">
+                Adoção
+            </a>
+
+        </nav>
+
+
+        <div class="botoes-header">
+
+            <a
+                href="adote.html"
+                class="botao-header quero-adotar"
+            >
+                Quero adotar
+            </a>
+
+
+            <a
+                href="pagamento.html"
+                class="botao-header seja-parceiro"
+            >
+                Seja parceiro
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+         BANNER
+    ========================= -->
+
+    <section class="banner">
+
+        <div class="banner-conteudo">
+
+            <h1>
+                Sobre o Meu<span> Amigo</span> de <span>Pata</span>
+            </h1>
+
+            <p>
+                Conectamos pessoas a cães e gatos de ONGs, com foco em adoção responsável e bem-estar animal.
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         CONTEÚDO
+    ========================= -->
+
+    <main class="conteudo">
+
+
+      <!-- SOBRE -->
+
+        <section class="secao">
+
+            <h2>
+                O QUE EU DEVO FAZER PARA <span>ADOTAR</span> MEU MELHOR AMIGO <span>AGORA</span>?
+            </h2>
+
+
+            <p> 
+             Escolha um pet da ONG <a href="adote.html" class="link-adocao">aqui</a> no site.
+            </p>
+            <p>Achou seu pet? Envie o formulário de interesse. A ONG entra em contato em até 48h
+
+            </p>
+        </section>
+
+
+
+        <!-- O QUE FAZEMOS -->
+
+        <section class="secao">
+
+            <h2>
+                O que <span>fazemos</span>
+            </h2>
+
+
+            <div class="cards">
+
+
+                <div class="card">
+
+                    <div class="icone">
+                        🐶
+                    </div>
+
+                    <h3>
+                        Adoção responsável
+                    </h3>
+
+                    <p>
+                          Ligamos animais sem lar a quem quer adotar.
+                    </p>
+
+                </div>
+
+
+
+                <div class="card">
+
+                    <div class="icone">
+                        ❤️
+                    </div>
+
+                    <h3>
+                        Bem-estar animal
+                    </h3>
+
+                    <p>
+                         Cuidado, respeito e responsabilidade em cada etapa.
+                    </p>
+
+                </div>
+
+
+
+              
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- COMO FUNCIONA -->
+
+        <section class="secao">
+
+            <h2>
+                Como <span>funciona</span>
+            </h2>
+
+
+            <p>
+                O processo de adoção envolve diferentes
+                etapas para que o encontro entre o pet e
+                sua nova família aconteça de maneira
+                responsável.
+            </p>
+
+
+            <div class="etapas">
+
+
+                <div class="etapa">
+
+                    <div class="numero">
+                        1
+                    </div>
+
+                    <h3>
+                        Conheça
+                    </h3>
+
+                    <p>
+                        Encontre um pet que combine
+                        com você e sua rotina.
+                    </p>
+
+                </div>
+
+
+
+                <div class="etapa">
+
+                    <div class="numero">
+                        2
+                    </div>
+
+                    <h3>
+                        Interesse
+                    </h3>
+
+                    <p>
+                        Demonstre interesse em
+                        realizar a adoção.
+                    </p>
+
+                </div>
+
+
+
+                <div class="etapa">
+
+                    <div class="numero">
+                        3
+                    </div>
+
+                    <h3>
+                        Avaliação
+                    </h3>
+
+                    <p>
+                        A ONG 
+                        avalia o perfil do adotante.
+                    </p>
+
+                </div>
+
+
+
+                <div class="etapa">
+
+                    <div class="numero">
+                        4
+                    </div>
+
+                    <h3>
+                        Novo lar
+                    </h3>
+
+                    <p>
+                        Com tudo certo, começa uma
+                        nova história juntos.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- POSSE RESPONSÁVEL -->
+
+        <section class="secao">
+
+            <h2>
+                A importância da
+                <span>adoção responsável</span>
+            </h2>
+
+
+            <p>
+                Adotar um animal significa assumir uma
+                responsabilidade que pode durar muitos anos.
+            </p>
+
+
+            <p>
+                Antes de decidir, avalie sua rotina, espaço, condições financeiras, tempo e disposição.
+            </p>
+
+
+            <p>
+               Isso garante ao pet segurança, carinho, alimentação, saúde e uma família preparada.
+            </p>
+
+        </section>
+
+
+
+        <!-- PROPÓSITO -->
+
+        <section class="secao proposito">
+
+            <h2>
+                Nosso propósito
+            </h2>
+
+
+            <p>
+                Estimular a adoção responsável e reduzir o abandono, criando mais lares para os pets.
+            </p>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer>
+
+     <p>&copy; 2026 MEU AMIGO DE PATA. Todos os direitos reservados.</p>
+     <p>Feito com ❤️ para quem ama os animais.</p>
+
+    </footer>
+
+
+</body>
+
+</html>
